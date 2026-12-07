@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pahala Purnama Travel — Spring Boot
 
 Project website Java Spring Boot + Thymeleaf, direkonstruksi menggunakan file Figma `.fig` yang diunggah. Aset gambar dari arsip Figma disertakan pada `src/main/resources/static/assets`.
@@ -19,3 +20,7 @@ Project website Java Spring Boot + Thymeleaf, direkonstruksi menggunakan file Fi
 - Beberapa informasi pada desain sangat kecil/tidak sepenuhnya terbaca; verifikasi ulang data operasional (harga, jadwal, alamat, nomor kontak) sebelum dipublikasikan.
 - Form kirim pesan saat ini merupakan handler demo yang menampilkan konfirmasi pada halaman; belum disambungkan ke email/database.
 - Transisi pergantian halaman menggunakan fade/dissolve halus.
+=======
+# pahala-purnama-travel
+Website Pahala Purnama Travel
+>>>>>>> 99baed8df5dfaff08db8b7f3a77778cb11a625fb
